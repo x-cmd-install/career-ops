@@ -1,0 +1,194 @@
+about:
+  description: "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin."
+  license: MIT
+  homepage: https://career-ops.org
+  head: e74d769
+  archived: false
+  latestVersion: "web-v0.19.0"
+  latestRelease: "web-v0.19.0"
+  latestPrerelease: "2.0.0-rc.1"
+  collectedAt: 2026-12-02T22:02:06Z
+timeline:
+  created: 2026-04-04
+  lastCommit: 2026-12-02
+  lastVersion: 2026-12-01
+  lastRelease: 2026-12-01
+  lastPrerelease: 2026-06-20
+popularity:
+  star: 86173
+  watcher: 257
+  fork: 15724
+  release: 63
+  contributor: 886
+  pullRequest: 5585
+  issue: 2333
+language:
+  JavaScript: 31985096
+  TypeScript: 1766987
+  Go: 917862
+  HTML: 155636
+  Shell: 131709
+  CSS: 15062
+  TeX: 10454
+  Dockerfile: 4132
+  Nix: 4112
+  PowerShell: 3960
+totalBytes: 34995010
+recent:
+  last30d:
+    since: 2026-11-02
+    release: 6
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last60d:
+    since: 2026-10-03
+    release: 12
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last90d:
+    since: 2026-09-03
+    release: 20
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last180d:
+    since: 2026-06-05
+    release: 55
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last360d:
+    since: 2025-12-07
+    release: 63
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last720d:
+    since: 2024-12-12
+    release: 63
+    mergedPR: 0
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+total:
+  release: 63
+  mergedPR: 4371
+  openPR: 168
+  closedIssue: 2001
+  openIssue: 332
+  commit: 5168
+---
+path: /home/runner/.x-repo/github.com/santifer/career-ops
+collectedAt: 2026-12-02T22:02:19Z
+loc:
+  JavaScript:
+    code: 472445
+    comments: 133724
+    blanks: 47781
+    files: 2935
+  Go:
+    code: 21872
+    comments: 2795
+    blanks: 2290
+    files: 118
+  Tsx:
+    code: 20632
+    comments: 1243
+    blanks: 1326
+    files: 154
+  Json:
+    code: 15594
+    comments: 0
+    blanks: 0
+    files: 289
+  TypeScript:
+    code: 11483
+    comments: 3125
+    blanks: 1106
+    files: 125
+  Yaml:
+    code: 3081
+    comments: 4166
+    blanks: 497
+    files: 28
+  Sh:
+    code: 2192
+    comments: 587
+    blanks: 221
+    files: 4
+  Html:
+    code: 1298
+    comments: 423
+    blanks: 116
+    files: 61
+  Svg:
+    code: 719
+    comments: 0
+    blanks: 4
+    files: 30
+  Tex:
+    code: 316
+    comments: 88
+    blanks: 38
+    files: 5
+  Css:
+    code: 271
+    comments: 65
+    blanks: 26
+    files: 1
+  Xml:
+    code: 136
+    comments: 2
+    blanks: 0
+    files: 5
+  PowerShell:
+    code: 63
+    comments: 7
+    blanks: 10
+    files: 2
+  Bash:
+    code: 55
+    comments: 28
+    blanks: 7
+    files: 1
+  Dockerfile:
+    code: 55
+    comments: 21
+    blanks: 9
+    files: 2
+  Nix:
+    code: 44
+    comments: 35
+    blanks: 17
+    files: 1
+  Markdown:
+    code: 0
+    comments: 55919
+    blanks: 21171
+    files: 422
+  Text:
+    code: 0
+    comments: 2123
+    blanks: 101
+    files: 127
+total:
+  code: 556555
+  comments: 208705
+  blanks: 76414
+  files: 4310
+---
+
+---
