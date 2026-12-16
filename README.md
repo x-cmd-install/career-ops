@@ -2,7 +2,7 @@
 
 [中文版本](./README.cn.md)
 
-Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin.
+Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.
 
 [![x-cmd/install — career-ops Code Quality Monitoring Repo Card](https://x-cmd.com/repo-card/career-ops.svg)](https://x-cmd.com/install/career-ops)
 
@@ -14,14 +14,14 @@ x install career-ops
 
 ## Code insight
 
-Total: **626,958** lines of code across **4313** files in the top 5 languages.
+Total: **630,670** lines of code across **4322** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| JavaScript | 541,601 | 146,524 | 53,945 | 3421 |
+| JavaScript | 545,319 | 147,272 | 54,236 | 3430 |
 | Go | 23,570 | 2,954 | 2,411 | 138 |
 | Tsx | 22,285 | 1,309 | 1,410 | 160 |
-| Json | 19,025 | 0 | 0 | 466 |
+| Json | 19,026 | 0 | 0 | 466 |
 | TypeScript | 11,715 | 3,280 | 1,143 | 128 |
 
 ## Source
@@ -32,34 +32,34 @@ Total: **626,958** lines of code across **4313** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `web-v0.19.0` (2026-12-01)
-- **Last commit**: 2026-12-14
+- **Latest**: `web-v0.20.0` (2026-12-16)
+- **Last commit**: 2026-12-16
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 88,735 · **Forks**: 16,113 · **Open issues**: 2,547 · **Contributors**: 944
+- **Stars**: 88,933 · **Forks**: 16,142 · **Open issues**: 2,556 · **Contributors**: 950
 
 ## Totals (cumulative)
 
-- **Releases**: 63 · **Merged PRs**: 4969 · **Open PRs**: 301 · **Closed issues**: 2119 · **Open issues**: 428 · **Commits**: 5790
+- **Releases**: 65 · **Merged PRs**: 5040 · **Open PRs**: 321 · **Closed issues**: 2121 · **Open issues**: 435 · **Commits**: 5799
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-16 | 10 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-16 | 18 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-18 | 52 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-20 | 63 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-25 | 63 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-16 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-17 | 10 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-17 | 18 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-19 | 53 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-21 | 65 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-26 | 65 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [career-ops-sbom.spdx.json](https://github.com/santifer/career-ops/releases/download/career-ops-v1.41.0/career-ops-sbom.spdx.json) | 658.2 KiB | `other` |
+| [career-ops-sbom.spdx.json](https://github.com/santifer/career-ops/releases/download/career-ops-v2.0.0/career-ops-sbom.spdx.json) | 669.1 KiB | `other` |
 
 ## Improve this data
 
@@ -70,4 +70,4 @@ Install metadata for career-ops lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:58:20Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:36:14Z._
