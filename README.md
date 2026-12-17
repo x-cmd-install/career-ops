@@ -38,22 +38,22 @@ Total: **630,670** lines of code across **4322** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 88,933 · **Forks**: 16,142 · **Open issues**: 2,556 · **Contributors**: 950
+- **Stars**: 89,070 · **Forks**: 16,169 · **Open issues**: 2,566 · **Contributors**: 951
 
 ## Totals (cumulative)
 
-- **Releases**: 65 · **Merged PRs**: 5040 · **Open PRs**: 321 · **Closed issues**: 2121 · **Open issues**: 435 · **Commits**: 5799
+- **Releases**: 65 · **Merged PRs**: 5036 · **Open PRs**: 335 · **Closed issues**: 2123 · **Open issues**: 443 · **Commits**: 5801
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-17 | 10 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-17 | 18 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-19 | 53 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-21 | 65 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-26 | 65 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-17 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-18 | 10 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-18 | 18 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-20 | 53 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-22 | 65 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-27 | 65 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for career-ops lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:36:14Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T10:26:18Z._
