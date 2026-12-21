@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 685189,
       "digest": "sha256:a08a359a58e4bb61c129fbcbcc097670696975aa235442101fc745345acfd1eb",
-      "download_count": 46,
+      "download_count": 59,
       "created_at": "2026-12-16T07:40:59Z",
       "updated_at": "2026-12-16T07:40:59Z",
       "browser_download_url": "https://github.com/career-ops-hq/career-ops/releases/download/career-ops-v2.0.0/career-ops-sbom.spdx.json"
