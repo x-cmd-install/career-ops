@@ -14,15 +14,15 @@ x install career-ops
 
 ## Code insight
 
-Total: **665,542** lines of code across **4573** files in the top 5 languages.
+Total: **674,358** lines of code across **4618** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| JavaScript | 577,994 | 156,091 | 57,370 | 3656 |
-| Go | 24,417 | 3,050 | 2,462 | 142 |
-| Tsx | 22,640 | 1,352 | 1,425 | 164 |
-| Json | 19,432 | 0 | 0 | 481 |
-| TypeScript | 12,006 | 3,373 | 1,175 | 130 |
+| JavaScript | 585,264 | 157,624 | 57,996 | 3693 |
+| Go | 24,513 | 3,072 | 2,470 | 143 |
+| Tsx | 23,433 | 1,369 | 1,469 | 166 |
+| Json | 19,519 | 0 | 0 | 482 |
+| TypeScript | 12,442 | 3,387 | 1,224 | 134 |
 
 ## Source
 
@@ -33,27 +33,27 @@ Total: **665,542** lines of code across **4573** files in the top 5 languages.
 ## Release
 
 - **Latest**: `web-v0.20.0` (2026-12-16)
-- **Last commit**: 2026-12-24
+- **Last commit**: 2026-12-26
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 90,524 · **Forks**: 16,358 · **Open issues**: 2,766 · **Contributors**: 1,005
+- **Stars**: 90,875 · **Forks**: 16,409 · **Open issues**: 2,802 · **Contributors**: 1,017
 
 ## Totals (cumulative)
 
-- **Releases**: 65 · **Merged PRs**: 5389 · **Open PRs**: 409 · **Closed issues**: 2267 · **Open issues**: 499 · **Commits**: 6163
+- **Releases**: 65 · **Merged PRs**: 5467 · **Open PRs**: 409 · **Closed issues**: 2295 · **Open issues**: 507 · **Commits**: 6244
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-26 | 8 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-26 | 16 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-28 | 51 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-30 | 65 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-04 | 65 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-27 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-28 | 8 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-28 | 16 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-30 | 49 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-01 | 65 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-06 | 65 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for career-ops lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:55:23Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:28:15Z._
